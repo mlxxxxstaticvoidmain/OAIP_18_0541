@@ -31,14 +31,15 @@ def run_sequential(files):
     start = time.time()
     for f in files:
         process_image(f)
-    print(f"Последовательно: {time.time() - start:.3f} сек")
+    print(f"Последовательно: {time.time() - start} сек")
 
 
 def run_parallel(files):
     start = time.time()
     with Pool() as pool:
         pool.map(process_image, files)
-    print(f"Параллельно:     {time.time() - start:.3f} сек")
+    print(f"Параллельно: {time.time() - start} сек")
+
 
 
 def main():
