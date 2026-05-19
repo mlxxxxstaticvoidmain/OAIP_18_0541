@@ -39,7 +39,6 @@ def process_image(filename):
     
     img = img.convert("L")
     
-    # Сохранение
     img.save(os.path.join(OUTPUT_DIR, "out_" + filename))
     return filename
 
